@@ -1,10 +1,32 @@
-<!DOCTYPE html>
+{% load static %}
+
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    {include 'components/sty .html'}
+
+
+    <title>Document</title>
 </head>
 <body>
-$END$
+
+<div class="container">
+    <header>
+{% include 'layout/_navbar.html'%}
+    </header>
+
+    <main>
+        {% block main%}
+        {% endblock %}
+    </main>
+{% include 'layout/footer.html'%}
+</div>
+
+{%include 'components/_scripts.html'%}
+
 </body>
 </html>

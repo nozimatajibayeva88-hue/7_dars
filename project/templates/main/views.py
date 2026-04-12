@@ -39,3 +39,6 @@ def car_detail(request, car_id: int):
 def about(request):
     return render(request, 'main/about/html')
 
+def add_book(request: HttpRequest):
+    print(request.GET)
+    return HttpResponse("salom")
